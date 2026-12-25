@@ -38,6 +38,7 @@ return (
         <button
             type="button"
             disabled
+            title="Apple sign-in is coming soon"
             className="py-3 px-4 border rounded-xl flex justify-center items-center gap-3 opacity-50 cursor-not-allowed"
             aria-label="Continue with Apple"
         >
