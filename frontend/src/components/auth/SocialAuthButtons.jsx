@@ -24,11 +24,6 @@ const handleGoogleSignIn = async () => {
     console.log('Google sign-in');
 };
 
-const handleAppleSignIn = async () => {
-    // Implement Apple sign-in logic
-    console.log('Apple sign-in');
-};
-
 return (
     <div className="flex flex-col gap-4 mt-6">
         <button
@@ -42,8 +37,8 @@ return (
         </button>
         <button
             type="button"
-            onClick={handleAppleSignIn}
-            className="py-3 px-4 border rounded-xl flex justify-center items-center gap-3 hover:bg-gray-50 transition duration-300 focus:outline-none focus:ring-2 focus:ring-gray-200"
+            disabled
+            className="py-3 px-4 border rounded-xl flex justify-center items-center gap-3 opacity-50 cursor-not-allowed"
             aria-label="Continue with Apple"
         >
             <FaApple className="text-black" />
