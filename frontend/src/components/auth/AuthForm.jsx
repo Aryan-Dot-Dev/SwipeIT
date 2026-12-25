@@ -163,7 +163,7 @@ export default function AuthForm({ isSignup, setIsSignup, setSuccess }) {
       <div className="text-center mt-6">
         <p className="text-sm text-gray-600">
           {isSignup ? 'Already have an account?' : `Don't have an account?`}{' '}
-          <button onClick={() => {
+          <button type="button" onClick={() => {
             setIsSignup(!isSignup)
             setForm({
               name: '',
